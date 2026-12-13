@@ -1,0 +1,8 @@
+node_modules/
+.quasar/
+/dist/
+.env*
+!.env.example
+*.log
+.pnpm-store/
+quasar.config.*.temporary.compiled*

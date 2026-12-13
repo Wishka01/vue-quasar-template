@@ -1,0 +1,46 @@
+{
+  "name": "frontend-template",
+  "version": "0.1.0",
+  "description": "Plantilla web Vue y Quasar para aplicaciones administrativas",
+  "productName": "Plantilla Quasar",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "typecheck": "vue-tsc --noEmit",
+    "format:check": "prettier --check \"src/**/*.{ts,vue,scss}\" quasar.config.ts",
+    "postinstall": "quasar prepare --silent"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.0.0",
+    "quasar": "^2.23.3",
+    "vue": "^3.5.22",
+    "vue-i18n": "^11.3.0",
+    "vue-router": "^5.0.6"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^3.3.0",
+    "@types/node": "^22.19.11",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "prettier": "^3.8.1",
+    "sass": "^1.102.0",
+    "typescript": "^6.0.0",
+    "vue-tsc": "^3.3.3"
+  },
+  "keywords": [
+    "quasar",
+    "quasar-app",
+    "quasar-cli",
+    "quasar-app-vite",
+    "vite",
+    "vue",
+    "vuejs"
+  ],
+  "engines": {
+    "node": ">=22.22.0",
+    "pnpm": ">=11.0.0"
+  },
+  "packageManager": "pnpm@11.13.1"
+}
